@@ -1,12 +1,14 @@
-# Namaste! Main Adarsh Patwa hoon 👋
+# Hi, I'm Adarsh Patwa 👋
 
-## Mere Baare Mein
-- 🎓 Main abhi padhai kar raha hoon
-- 💻 Programming seekh raha hoon
-- 🚀 GitHub pe nayi journey shuru ki hai
+🎓 I am a BCA student (3rd Year)  
+💻 I am interested in Web Development  
+📚 My hobbies are reading books and playing cricket  
+🌱 Currently learning English communication and coding skills  
 
-## Mujhe Kya Aata Hai
-- 🛠️ Tools: Git, GitHub
+## 🔧 Skills
+- HTML, CSS (Basic)
+- JavaScript (Learning)
 
-## Mujhse Sampark Karo
-- 📧 Email: apna email likho
+## 📫 Contact
+- Phone no: 9219285779
+- Email: patwaadarsh2716@gmail.com
